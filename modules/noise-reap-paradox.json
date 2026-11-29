@@ -1,0 +1,40 @@
+{
+  "id": "noise-reap-paradox",
+  "name": "Paradox",
+  "maker": "Noise Reap",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/noise-reap-paradox",
+    "listedAs": "Noise Reap Paradox"
+  },
+  "inputs": [
+    "A 1V",
+    "EXFM",
+    "1V LINKED",
+    "B 1V"
+  ],
+  "outputs": [
+    "A TRI",
+    "A SAW",
+    "MIX",
+    "B TRI",
+    "B SQUARE"
+  ],
+  "signals": {
+    "A 1V": "pitch",
+    "EXFM": "any",
+    "1V LINKED": "pitch",
+    "B 1V": "pitch",
+    "A TRI": "audio",
+    "A SAW": "audio",
+    "MIX": "audio",
+    "B TRI": "audio",
+    "B SQUARE": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 9 jacks checked); https://modulargrid.net/e/noise-reap-paradox and https://noisereap.com/archive/paradox-v1",
+  "notes": "Paradox V1 (discontinued; replaced by Paradox V2, a separate module). A/B prefixes come from the OSC A and OSC B sections. Waveform outputs are marked with icons only (names ours): OSC A triangle and saw, OSC B triangle and square. MIX is an equal sum of the saw and square outputs. 1V LINKED tracks both oscillators together; A 1V and B 1V control each one separately. EXFM is a linear external FM input; it sits in the OSC A row, and the source does not say which oscillator it targets. Internally, A's triangle FMs B (FM AMT knob) and B's triangle syncs A (SYNC A to B switch); SELF MOD feeds A's triangle back into its own core.",
+  "contributors": [
+    "jchiet"
+  ]
+}

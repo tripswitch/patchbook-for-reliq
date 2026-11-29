@@ -1,0 +1,60 @@
+{
+  "id": "black-corporation-deckards-voice",
+  "name": "Deckard's Voice",
+  "maker": "Black Corporation",
+  "hp": 32,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/black-corporation-deckard-s-voice",
+    "listedAs": "Black Corporation Deckard's Voice"
+  },
+  "inputs": [
+    "1V/OCT",
+    "GATE",
+    "FM IN",
+    "SYNC IN",
+    "LFO SPEED CV",
+    "PWM SPEED CV",
+    "PW CV",
+    "FILTER IN",
+    "BRILLIANCE CV",
+    "RESONANCE CV",
+    "VELOCITY CV"
+  ],
+  "outputs": [
+    "SQUARE OUT",
+    "SAW OUT",
+    "SINE OUT",
+    "NOISE OUT",
+    "MIX OUT",
+    "LFO OUT",
+    "EG OUT",
+    "MASTER OUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "GATE": "gate",
+    "FM IN": "any",
+    "SYNC IN": "audio",
+    "LFO SPEED CV": "cv",
+    "PWM SPEED CV": "cv",
+    "PW CV": "cv",
+    "FILTER IN": "audio",
+    "BRILLIANCE CV": "cv",
+    "RESONANCE CV": "cv",
+    "VELOCITY CV": "cv",
+    "SQUARE OUT": "audio",
+    "SAW OUT": "audio",
+    "SINE OUT": "audio",
+    "NOISE OUT": "audio",
+    "MIX OUT": "audio",
+    "LFO OUT": "cv",
+    "EG OUT": "cv",
+    "MASTER OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Panel graphic supplied by contributor (all 19 jacks checked); Deckard's Voice operation manual (2024), p.7 Inputs/Outputs list: https://black-corporation.com/m/assets/support/4/deckards_voice_manual_eng.pdf",
+  "notes": "Two rows of jacks along the bottom; the MASTER OUT label sits over the master volume knob, with the output jack below it at the end of the lower row. Panel prints PW CV where the manual says 'PWM CV'. Brilliance CV and Resonance CV act on both the HPF and LPF. Square/Saw/Sine/Noise outs are raw and unfiltered; Mix Out sums them. Saw is the CS-80-style glitched saw. EG Out is the VCA ADSR (0-10V); LFO Out is -5/+5V; Velocity CV scales the output VCA. ModularGrid's 'master and line level outputs' is not reflected on the panel: there is one Master Out jack.",
+  "contributors": [
+    "jchiet"
+  ]
+}

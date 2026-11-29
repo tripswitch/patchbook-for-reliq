@@ -1,0 +1,44 @@
+{
+  "id": "birdkids-thebateleur-voltage-controlled-oscillator-mki",
+  "name": "The Bateleur - Voltage Controlled Oscillator MKI",
+  "maker": "birdkids",
+  "hp": 22,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/birdkids-thebateleur-voltage-controlled-oscillator-mki",
+    "listedAs": "birdkids TheBateleur - Voltage Controlled Oscillator MKI"
+  },
+  "inputs": [
+    "1V/OCT",
+    "CUTOFF",
+    "PWM",
+    "FM",
+    "IN"
+  ],
+  "outputs": [
+    "SINE",
+    "TRI",
+    "SAW",
+    "PULSE",
+    "SUB",
+    "OUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "CUTOFF": "cv",
+    "PWM": "cv",
+    "FM": "any",
+    "IN": "audio",
+    "SINE": "audio",
+    "TRI": "audio",
+    "SAW": "audio",
+    "PULSE": "audio",
+    "SUB": "audio",
+    "OUT": "audio"
+  },
+  "confidence": "medium",
+  "source": "Front-panel photo supplied by contributor (11 jacks counted); jack list from https://modulargrid.net/e/birdkids-thebateleur-voltage-controlled-oscillator-mki (manufacturer-approved: inputs 1V/OCT, CUTOFF CV, PWM CV, FM CV, FILTER INPUT; outputs SINE, TRI, SAW, PULSE, SUB, FILTER OUTPUT)",
+  "notes": "Left column: 1V/OCT, CUTOFF (yellow ring), the Filter/Self-oscillation toggle (yellow ring, lower position marked with the self-oscillation symbol), PWM, FM (white ring), then the FM/Through-Zero FM toggle (white ring). The PWM/FM assignment of the two lower left jacks follows the panel colour coding (yellow = filter, white = FM) and should be confirmed by patching. Right column: sine, triangle, saw and pulse outputs (icon labels; names ours), SUB, then the yellow filter IN. The yellow OUT below the Cutoff knob is the filter output. FM is set to 'any' because the switchable through-zero FM is mainly used at audio rate.",
+  "contributors": [
+    "jchiet"
+  ]
+}

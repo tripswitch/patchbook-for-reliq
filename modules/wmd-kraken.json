@@ -1,0 +1,46 @@
+{
+  "id": "wmd-kraken",
+  "name": "Kraken",
+  "maker": "WMD",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-kraken",
+    "listedAs": "WMD Kraken"
+  },
+  "inputs": [
+    "LO TUNE",
+    "PITCH",
+    "OVER",
+    "SNARES",
+    "SHELL",
+    "DECAY",
+    "WRECK",
+    "VELOCITY",
+    "HEAD",
+    "RIM",
+    "ACCENT"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "LO TUNE": "cv",
+    "PITCH": "cv",
+    "OVER": "cv",
+    "SNARES": "cv",
+    "SHELL": "cv",
+    "DECAY": "cv",
+    "WRECK": "cv",
+    "VELOCITY": "cv",
+    "HEAD": "gate",
+    "RIM": "gate",
+    "ACCENT": "gate",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); Kraken user manual, sections 3-5: https://docs.wmdevices.com/kraken",
+  "notes": "Physically modelled snare. HEAD and RIM each trigger their own exciter; both together give a rimshot. Holding either gate high keeps the envelope open. ACCENT, while high, adds decay, level and velocity to every hit. OVER is the Overtone CV. With nothing in WRECK, a fixed amount of the selected distortion is applied; VELOCITY defaults to about 80% when unpatched. CV inputs add to their knobs (5V = full sweep). Gate threshold 2V.",
+  "contributors": [
+    "jchiet"
+  ]
+}

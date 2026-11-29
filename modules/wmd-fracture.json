@@ -1,0 +1,46 @@
+{
+  "id": "wmd-fracture",
+  "name": "Fracture",
+  "maker": "WMD",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-fracture",
+    "listedAs": "WMD Fracture"
+  },
+  "inputs": [
+    "SPREAD",
+    "FREQ",
+    "DENSITY",
+    "REVERB",
+    "SURFACE",
+    "DECAY",
+    "PITCH",
+    "TRIG",
+    "TICK",
+    "INF"
+  ],
+  "outputs": [
+    "OUT R",
+    "OUT L"
+  ],
+  "signals": {
+    "SPREAD": "cv",
+    "FREQ": "cv",
+    "DENSITY": "cv",
+    "REVERB": "cv",
+    "SURFACE": "cv",
+    "DECAY": "cv",
+    "PITCH": "cv",
+    "TRIG": "gate",
+    "TICK": "gate",
+    "INF": "gate",
+    "OUT R": "audio",
+    "OUT L": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); Fracture user manual, section 5 Inputs and Outputs: https://docs.wmdevices.com/fracture",
+  "notes": "Granular clap/particle percussion, stereo. The panel prints 'TRIG - [ACC] - TICK' across two jacks: TRIG starts a particle burst, the burst is accented if TICK is high at that moment, and a trigger at TICK alone plays a single particle. PITCH sets the burst's centre pitch and takes pitch control away from FREQ. INF turns off the decay envelope for a continuous particle cloud. OUT L alone gives mono. The six CV inputs add to their knobs (5V = full sweep). ModularGrid also has a plain 'WMD Fracture' listing; this file uses the '(Black)' listing to match the black panel.",
+  "contributors": [
+    "jchiet"
+  ]
+}

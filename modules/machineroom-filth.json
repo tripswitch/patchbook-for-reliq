@@ -1,0 +1,38 @@
+{
+  "id": "machineroom-filth",
+  "name": "FILTH",
+  "maker": "MachineRoom",
+  "hp": 10,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/machineroom-filth",
+    "listedAs": "MachineRoom FILTH"
+  },
+  "inputs": [
+    "CV",
+    "1V/OCT",
+    "CV VCA 1",
+    "CV VCA 2",
+    "IN 1",
+    "IN 2",
+    "IN 3"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "CV": "cv",
+    "1V/OCT": "pitch",
+    "CV VCA 1": "cv",
+    "CV VCA 2": "cv",
+    "IN 1": "audio",
+    "IN 2": "audio",
+    "IN 3": "audio",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); https://modulargrid.net/e/machineroom-filth and https://www.perfectcircuit.com/machineroom-filth.html (the maker's product page blocks automated access)",
+  "notes": "Transistor ladder filter (LP/HP, 12/24dB) with Overload and a built-in linear VCA. The panel prints CV VCA twice; 1 and 2 (left to right) are ours. The two VCA CV inputs work in parallel, e.g. an envelope plus a velocity offset. CV is cutoff modulation through the CV LEVEL knob; 1V/OCT is the keytracking input (the filter self-oscillates in 24dB mode and tracks over about 5 octaves). IN 1-3 are mixed into the filter for paraphonic use. The VCA switch takes the VCA in or out of the signal path.",
+  "contributors": [
+    "jchiet"
+  ]
+}

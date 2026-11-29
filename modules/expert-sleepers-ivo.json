@@ -1,0 +1,34 @@
+{
+  "id": "expert-sleepers-ivo",
+  "name": "Ivo",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-ivo",
+    "listedAs": "Expert Sleepers Ivo"
+  },
+  "inputs": [
+    "CUTOFF 1",
+    "CUTOFF 2",
+    "FEEDBACK",
+    "INPUT 1",
+    "INPUT 2"
+  ],
+  "outputs": [
+    "OUTPUT"
+  ],
+  "signals": {
+    "CUTOFF 1": "cv",
+    "CUTOFF 2": "cv",
+    "FEEDBACK": "cv",
+    "INPUT 1": "audio",
+    "INPUT 2": "audio",
+    "OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); Ivo user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/ivo_manual.pdf",
+  "notes": "The panel prints Cutoff and Input twice each; 1 and 2 (top to bottom) are ours. CUTOFF 1 is approximately 1V/oct; CUTOFF 2, FEEDBACK and INPUT 2 have attenuators (dotted lines on the panel). The two cutoff CVs are summed, and the two audio inputs are mixed. Poles switch selects 2-pole (self-oscillating) or 3-pole low-pass.",
+  "contributors": [
+    "jchiet"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "wmd-crater",
+  "name": "Crater",
+  "maker": "WMD",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-crater",
+    "listedAs": "WMD Crater"
+  },
+  "inputs": [
+    "1V/OCT",
+    "DECAY",
+    "TIMBRE",
+    "CLICK LVL",
+    "TRIGGER",
+    "ACCENT",
+    "SATURATION"
+  ],
+  "outputs": [
+    "OUTPUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "DECAY": "cv",
+    "TIMBRE": "cv",
+    "CLICK LVL": "cv",
+    "TRIGGER": "gate",
+    "ACCENT": "gate",
+    "SATURATION": "cv",
+    "OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); Crater user manual, section 7 Inputs and Outputs: https://docs.wmdevices.com/crater",
+  "notes": "Hybrid kick drum. TRIGGER plays the kick; a gate held high sustains it at the SUSTAIN level. Patch ACCENT alone to always play accented hits. TIMBRE selects among 14 sampled clicks; CLICK LVL sets the click volume. SATURATION boosts and saturates with positive CV and attenuates with negative CV, ahead of the 3-position clipping switch. 1V/OCT tracks for bassline use. Gate threshold 2V.",
+  "contributors": [
+    "jchiet"
+  ]
+}

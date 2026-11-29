@@ -1,0 +1,38 @@
+{
+  "id": "tasty-chips-ecr-plus",
+  "name": "ECR+",
+  "maker": "Tasty Chips",
+  "hp": 26,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/tasty-chips-ecr",
+    "listedAs": "Tasty Chips ECR+"
+  },
+  "inputs": [
+    "IN L",
+    "IN R",
+    "POS",
+    "X",
+    "WIDTH",
+    "AUX"
+  ],
+  "outputs": [
+    "OUT L",
+    "OUT R"
+  ],
+  "signals": {
+    "IN L": "audio",
+    "IN R": "audio",
+    "POS": "cv",
+    "X": "cv",
+    "WIDTH": "cv",
+    "AUX": "cv",
+    "OUT L": "audio",
+    "OUT R": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); https://modulargrid.net/e/tasty-chips-ecr; jack functions per the ECR-1 manual 1.1.2 (same jacks): https://www.tastychips.nl/downloads/ECR-1/UserManual/ecr1-manual-1.1.2.pdf",
+  "notes": "ECR+ (mark II of the ECR-1). The panel prints IN and OUT once each under their L/R pairs; IN/OUT prefixes are ours. IN L also carries a stereo/mono symbol; the input takes stereo or dual-mono audio. CV inputs take -5 to +5V: POS modulates the response start position, X crossfades between the background and foreground convolvers, WIDTH sets stereo width, and AUX is assignable to wet level, pitch or input level.",
+  "contributors": [
+    "jchiet"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "pittsburgh-modular-local-parks",
+  "name": "Local Parks",
+  "maker": "Pittsburgh Modular",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/pittsburgh-modular-local-parks",
+    "listedAs": "Pittsburgh Modular Local Parks"
+  },
+  "inputs": [
+    "PITCH",
+    "FM",
+    "SYNC",
+    "MOD",
+    "BLADE CV",
+    "BINARY CV",
+    "PW"
+  ],
+  "outputs": [
+    "SINE",
+    "1/2 SINE",
+    "TRIANGLE",
+    "SAW",
+    "BLADE",
+    "BINARY",
+    "PULSE"
+  ],
+  "signals": {
+    "PITCH": "pitch",
+    "FM": "any",
+    "SYNC": "audio",
+    "MOD": "cv",
+    "BLADE CV": "cv",
+    "BINARY CV": "cv",
+    "PW": "cv",
+    "SINE": "audio",
+    "1/2 SINE": "audio",
+    "TRIANGLE": "audio",
+    "SAW": "audio",
+    "BLADE": "audio",
+    "BINARY": "audio",
+    "PULSE": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 14 jacks checked); Local Parks manual (2024), Knobs and Jacks: https://static1.squarespace.com/static/56aeb9254d088e3be58a3d47/t/65ae9da13869321e6a45b361/1705942434445/Local+Parks+Manual.pdf",
+  "notes": "Top row are inputs, bottom row outputs. The panel prints 'blade' and 'binary' in both rows; the inputs are named BLADE CV and BINARY CV (the manual's names) so they differ from the outputs. 1/2 SINE is printed with a fraction symbol. FM is linear FM. The FM, BLADE CV, BINARY CV and PW inputs are normalled to the internal modulation LFO. MOD goes through the mod cv attenuator to the LFO rate; the manual's jack list calls it an exponential FM input. SYNC is hard sync (the manual calls it a gate input). The BINARY output mixes the binary-logic wave with Blade (switch up), alone (centre) or with Pulse (down).",
+  "contributors": [
+    "jchiet"
+  ]
+}

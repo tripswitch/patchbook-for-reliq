@@ -1,0 +1,42 @@
+{
+  "id": "pladask-elektrisk-stereo-rom",
+  "name": "Stereo ROM",
+  "maker": "Pladask Elektrisk",
+  "hp": 12,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/pladask-elektrisk-stereo-rom",
+    "listedAs": "Pladask Elektrisk Stereo ROM"
+  },
+  "inputs": [
+    "IN L",
+    "IN R",
+    "DECAY",
+    "FM",
+    "CLK",
+    "AM",
+    "TXT"
+  ],
+  "outputs": [
+    "OUT L",
+    "OUT R",
+    "SUM"
+  ],
+  "signals": {
+    "IN L": "audio",
+    "IN R": "audio",
+    "DECAY": "cv",
+    "FM": "cv",
+    "CLK": "cv",
+    "AM": "cv",
+    "TXT": "cv",
+    "OUT L": "audio",
+    "OUT R": "audio",
+    "SUM": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 10 jacks checked); ROM user manual: https://pladaskelektrisk.com/wp-content/uploads/2026/06/ROM_user_manual.pdf",
+  "notes": "Panel reads ROM; ModularGrid and the maker list it as Stereo ROM. The panel prints IN and OUT once each between L/R jacks; IN L/R and OUT L/R are ours. The inputs are linked, so a mono source in either one feeds both channels. SUM is an L+R output. CLK is CV for the DSP sample rate (12-48kHz), not a clock input; it also pitch-shifts the reverb. DECAY, FM, AM and TXT are CV inputs; CV adds to its knob, and +/-5V with the knob at noon covers the full range. AM, TXT and DECAY are low-pass filtered (no audio-rate response); CLK and FM respond to LFOs and low audio. MIX has no CV.",
+  "contributors": [
+    "jchiet"
+  ]
+}

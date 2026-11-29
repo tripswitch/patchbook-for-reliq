@@ -1,0 +1,38 @@
+{
+  "id": "expert-sleepers-otterley",
+  "name": "Otterley",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-otterley",
+    "listedAs": "Expert Sleepers Otterley"
+  },
+  "inputs": [
+    "SPEED",
+    "SPREAD",
+    "RESET"
+  ],
+  "outputs": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5"
+  ],
+  "signals": {
+    "SPEED": "cv",
+    "SPREAD": "cv",
+    "RESET": "gate",
+    "OUT 1": "cv",
+    "OUT 2": "cv",
+    "OUT 3": "cv",
+    "OUT 4": "cv",
+    "OUT 5": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); Otterley user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/otterley_manual.pdf",
+  "notes": "OUT 1-4 are sine or square LFOs (shape switch; centre position mutes them) with a -5V/0/+5V offset switch; SPEED (with attenuator, dotted line on the panel) and SPREAD set their rates, SPREAD fanning OUT 2-4 away from OUT 1. RESET holds OUT 1-4 while high and restarts them when it goes low. OUT 5 is an independent sine LFO with its own Speed knob and no CV.",
+  "contributors": [
+    "jchiet"
+  ]
+}

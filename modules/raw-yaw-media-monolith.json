@@ -1,0 +1,50 @@
+{
+  "id": "raw-yaw-media-monolith",
+  "name": "monolith",
+  "maker": "raw yaw media",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/raw-yaw-media-monolith",
+    "listedAs": "raw yaw media monolith"
+  },
+  "inputs": [
+    "ON",
+    "CLOCK",
+    "QUANT",
+    "BLEND",
+    "MOD",
+    "V/OCT",
+    "SHAPE",
+    "WET",
+    "DJ FILTER",
+    "IN L",
+    "IN R"
+  ],
+  "outputs": [
+    "GATE",
+    "OUT L",
+    "OUT R"
+  ],
+  "signals": {
+    "ON": "gate",
+    "CLOCK": "clock",
+    "QUANT": "gate",
+    "BLEND": "cv",
+    "MOD": "cv",
+    "V/OCT": "pitch",
+    "SHAPE": "cv",
+    "WET": "cv",
+    "DJ FILTER": "cv",
+    "IN L": "audio",
+    "IN R": "audio",
+    "GATE": "gate",
+    "OUT L": "audio",
+    "OUT R": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 14 jacks checked); jack descriptions from https://modulargrid.net/e/raw-yaw-media-monolith (manufacturer-approved)",
+  "notes": "FM/pitch-shifting reverb. Outputs are the circled jacks: GATE (top row) and OUT L/OUT R. IN L is copied to both channels when IN R is unpatched. ON and QUANT take gates that toggle FM modulation and pitch quantisation (ON also resets the modulator oscillator). V/OCT sets the FM modulator frequency and also the reverb pre-delay. CLOCK tempo-syncs the modulator period; GATE outputs a gate synced to that period. BLEND, DJ FILTER, WET, MOD and SHAPE are CV inputs for the knobs of the same names.",
+  "contributors": [
+    "jchiet"
+  ]
+}

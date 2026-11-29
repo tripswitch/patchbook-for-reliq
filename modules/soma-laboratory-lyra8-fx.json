@@ -1,0 +1,34 @@
+{
+  "id": "soma-laboratory-lyra8-fx",
+  "name": "Lyra8-FX",
+  "maker": "SOMA Laboratory",
+  "hp": 20,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/soma-laboratory-lyra8-fx",
+    "listedAs": "SOMA Laboratory Lyra8-FX"
+  },
+  "inputs": [
+    "TIME CV",
+    "FB CV",
+    "DRIVE CV",
+    "IN"
+  ],
+  "outputs": [
+    "DLY OUT",
+    "OUT"
+  ],
+  "signals": {
+    "TIME CV": "cv",
+    "FB CV": "cv",
+    "DRIVE CV": "cv",
+    "IN": "audio",
+    "DLY OUT": "audio",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Annotated panel diagram supplied by contributor (all 6 jacks identified); https://modulargrid.net/e/soma-laboratory-lyra8-fx",
+  "notes": "The panel prints only IN, DLY OUT and OUT. The three CV inputs are unlabelled jacks linked by arrows to their controls, so TIME CV, FB CV and DRIVE CV are our names. TIME CV (centre, between the two SELF switches) modulates the delay time of whichever delay has its switch down (CV); with the switch up (SELF) that delay modulates itself. FB CV goes through the delay feedback CV knob, and DRIVE CV through the distortion drive CV knob. DLY OUT is the 100% wet delay before the distortion; OUT is the main output, with the distortion after the delay. Audio is -5 to +5V; CV inputs expect 0 to +10V. A jumper on the PCB sets the distortion output level: open for Eurorack level, closed for the original Lyra-8 level. ModularGrid also has a 'Lyra8-FX (different knobs)' listing; this file uses the main one.",
+  "contributors": [
+    "jchiet"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "alm-akemies-castle",
+  "name": "Akemie's Castle",
+  "maker": "ALM Busy Circuits",
+  "hp": 38,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/alm-busy-circuits-akemie-s-castle",
+    "listedAs": "ALM Busy Circuits Akemie's Castle"
+  },
+  "inputs": [
+    "B V/OCT",
+    "B FB",
+    "A V/OCT",
+    "OP1 WAVE",
+    "OP2 WAVE",
+    "OP3 WAVE",
+    "OP4 WAVE",
+    "A FB",
+    "CHORD",
+    "INV",
+    "OP1 LEVEL",
+    "OP1 MULT",
+    "OP2 LEVEL",
+    "OP2 MULT",
+    "OP3 LEVEL",
+    "OP3 MULT",
+    "OP4 LEVEL",
+    "OP4 MULT"
+  ],
+  "outputs": [
+    "B OUT",
+    "A OUT"
+  ],
+  "signals": {
+    "B V/OCT": "pitch",
+    "B FB": "cv",
+    "A V/OCT": "pitch",
+    "OP1 WAVE": "cv",
+    "OP2 WAVE": "cv",
+    "OP3 WAVE": "cv",
+    "OP4 WAVE": "cv",
+    "A FB": "cv",
+    "CHORD": "cv",
+    "INV": "cv",
+    "OP1 LEVEL": "cv",
+    "OP1 MULT": "cv",
+    "OP2 LEVEL": "cv",
+    "OP2 MULT": "cv",
+    "OP3 LEVEL": "cv",
+    "OP3 MULT": "cv",
+    "OP4 LEVEL": "cv",
+    "OP4 MULT": "cv",
+    "B OUT": "audio",
+    "A OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 20 jacks checked); ALM011 operation manual v0.2, Panel Layout: https://assets.busycircuits.com/docs/alm011-manual.pdf",
+  "notes": "Every jack is a CV input except B OUT and A OUT (lower left). Osc A/Osc B and Operator 1-4 prefixes come from the panel sections; the panel prints V/Oct, Wave, Level and Mult more than once. Each operator's Wave jack is the unlabelled jack at the top of its column (dotted line to the Wave knob, which becomes an attenuator when patched). B FB is Osc B's feedback input (printed Fb°) and is normalled to Osc A's Feedback setting; A FB is Osc A's feedback CV (printed Fb, bottom row). INV is the chord inversion CV. V/OCT and CHORD expect about 0-10V, other inputs 0-5V; parameters respond only up to low audio rates. V/OCT, INV and FB inputs have no attenuators.",
+  "contributors": [
+    "jchiet"
+  ]
+}

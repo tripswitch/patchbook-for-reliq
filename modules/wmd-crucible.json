@@ -1,0 +1,46 @@
+{
+  "id": "wmd-crucible",
+  "name": "Crucible",
+  "maker": "WMD",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-crucible",
+    "listedAs": "WMD Crucible"
+  },
+  "inputs": [
+    "PITCH",
+    "TONE",
+    "EXCITE",
+    "DEFORM",
+    "SIZE",
+    "DECAY",
+    "INPUT",
+    "VELOCITY",
+    "EDGE",
+    "MID",
+    "CHOKE"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "PITCH": "cv",
+    "TONE": "cv",
+    "EXCITE": "cv",
+    "DEFORM": "cv",
+    "SIZE": "cv",
+    "DECAY": "cv",
+    "INPUT": "audio",
+    "VELOCITY": "cv",
+    "EDGE": "gate",
+    "MID": "gate",
+    "CHOKE": "gate",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); Crucible user manual, section 4 Inputs and Outputs: https://docs.wmdevices.com/crucible",
+  "notes": "Physically modelled cymbal. The six CV inputs add to their knobs (5V = full sweep). The panel prints 'EDGE - (bell icon) - MID' across two jacks: a trigger on EDGE or MID strikes that spot, and triggering both together (or a gate on one and a trigger on the other) strikes the bell. INPUT feeds audio into the cymbal's edge, alongside the internal stick. CHOKE damps the sound while high. Gate threshold 2V.",
+  "contributors": [
+    "jchiet"
+  ]
+}

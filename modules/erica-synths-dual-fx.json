@@ -1,0 +1,38 @@
+{
+  "id": "erica-synths-dual-fx",
+  "name": "Dual FX",
+  "maker": "Erica Synths",
+  "hp": 10,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/erica-synths-dual-fx",
+    "listedAs": "Erica Synths Dual FX"
+  },
+  "inputs": [
+    "FX1 CV IN",
+    "IN 1",
+    "FX2 CV IN",
+    "IN 2"
+  ],
+  "outputs": [
+    "FX1 OUT L",
+    "FX1 OUT R",
+    "FX2 OUT L",
+    "FX2 OUT R"
+  ],
+  "signals": {
+    "FX1 CV IN": "cv",
+    "IN 1": "audio",
+    "FX1 OUT L": "audio",
+    "FX1 OUT R": "audio",
+    "FX2 CV IN": "cv",
+    "IN 2": "audio",
+    "FX2 OUT L": "audio",
+    "FX2 OUT R": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); https://modulargrid.net/e/erica-synths-dual-fx; FX1-to-IN 2 normalling per retailer listings (e.g. https://www.bhphotovideo.com/c/product/1763513-REG/erica_synths_4751030821702_dual_fx_module.html)",
+  "notes": "Two identical sections, FX1 (left) and FX2 (right); each has a mono input and a stereo output. The panel prints CV IN, OUT L and OUT R twice, so FX1/FX2 prefixes are added from the section headings; IN 1 and IN 2 are as printed. FX1's output is normalled to IN 2, so the sections run in series until a cable is patched into IN 2. Each CV IN can be assigned to PARAM1, PARAM2 or DRY/WET (hold SELECT for 2 s, then press SELECT to cycle). CV range -5 to +5V.",
+  "contributors": [
+    "jchiet"
+  ]
+}

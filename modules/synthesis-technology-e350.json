@@ -1,0 +1,38 @@
+{
+  "id": "synthesis-technology-e350",
+  "name": "E350 Morphing Terrarium",
+  "maker": "Synthesis Technology",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/synthesis-technology-e350-morphing-terrarium",
+    "listedAs": "Synthesis Technology E350 Morphing Terrarium"
+  },
+  "inputs": [
+    "1V/OCT",
+    "FM",
+    "SYNC",
+    "MORPH X",
+    "MORPH Y",
+    "MORPH Z"
+  ],
+  "outputs": [
+    "XY OUT",
+    "Z OUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "FM": "any",
+    "SYNC": "audio",
+    "MORPH X": "cv",
+    "MORPH Y": "cv",
+    "MORPH Z": "cv",
+    "XY OUT": "audio",
+    "Z OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); E350 Morphing Terrarium manual, Controls and Jacks items 9-16: https://synthtech.com/docs/E350_manual.pdf",
+  "notes": "Wavetable VCO, 3 banks of 64 waves (BANK switch). MORPH X and MORPH Y scan an 8x8 grid for XY OUT; MORPH Z scans all 64 waves for Z OUT. No CV attenuators except FM: every CV adds to its knob. RANGE switch (HI/MID/LOW) reaches down to about one cycle in 13 minutes, so the outputs also serve as LFOs. SYNC hard-syncs above +0.25V. Outputs are 10V pk-pk, DC-coupled. ModularGrid URL follows the site's slug pattern but could not be opened to confirm; listedAs is confirmed from the module index.",
+  "contributors": [
+    "jchiet"
+  ]
+}

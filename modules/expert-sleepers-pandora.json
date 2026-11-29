@@ -1,0 +1,36 @@
+{
+  "id": "expert-sleepers-pandora",
+  "name": "Pandora",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-pandora",
+    "listedAs": "Expert Sleepers Pandora"
+  },
+  "inputs": [
+    "ALPHA",
+    "BETA",
+    "GAIN",
+    "FEED",
+    "MIX",
+    "INPUT"
+  ],
+  "outputs": [
+    "OUTPUT"
+  ],
+  "signals": {
+    "ALPHA": "cv",
+    "BETA": "cv",
+    "GAIN": "cv",
+    "FEED": "cv",
+    "MIX": "cv",
+    "INPUT": "audio",
+    "OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 7 jacks checked); Pandora user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/pandora_manual.pdf",
+  "notes": "Bandpass filter/distortion. ALPHA and BETA (0-12V = full knob range) control the two sides of the vactrol twin-T filter; GAIN, FEED and MIX take 0-5V for full range. Knob and CV add; negative CV is accepted. With the range switch on Low, short triggers into INPUT synthesise drum sounds.",
+  "contributors": [
+    "jchiet"
+  ]
+}

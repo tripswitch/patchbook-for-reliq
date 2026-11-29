@@ -1,0 +1,48 @@
+{
+  "id": "machineroom-trilobite",
+  "name": "Trilobite",
+  "maker": "MachineRoom",
+  "hp": 26,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/machineroom-trilobite",
+    "listedAs": "MachineRoom Trilobite"
+  },
+  "inputs": [
+    "OSC1 1V/OCT",
+    "OSC1 FM IN",
+    "OSC2 1V/OCT",
+    "OSC2 FM IN",
+    "OSC3 1V/OCT",
+    "OSC3 FM IN",
+    "PWM 1",
+    "PWM 2",
+    "PWM 3"
+  ],
+  "outputs": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "MIX OUT"
+  ],
+  "signals": {
+    "OSC1 1V/OCT": "pitch",
+    "OSC1 FM IN": "any",
+    "OSC2 1V/OCT": "pitch",
+    "OSC2 FM IN": "any",
+    "OSC3 1V/OCT": "pitch",
+    "OSC3 FM IN": "any",
+    "PWM 1": "cv",
+    "PWM 2": "cv",
+    "PWM 3": "cv",
+    "OUT 1": "audio",
+    "OUT 2": "audio",
+    "OUT 3": "audio",
+    "MIX OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 13 jacks checked); https://machineroom.com.ua/products-trilobite/ and https://modulargrid.net/e/machineroom-trilobite (manufacturer-approved)",
+  "notes": "Triple saw-core VCO with noise. Bottom row, left to right: 1V/OCT and FM IN for each oscillator (grouped under OSC 1, OSC 2 and OSC 3 labels; OSC1-3 prefixes come from those labels), then PWM 1-3 and OUT 1-3. MIX OUT is the single jack at the right, above the row. OSC1 1V/OCT is normalled to OSC2 and OSC3 1V/OCT. FM IN is linear FM, with the FM 1-3 knobs as attenuators; PWM inputs also have attenuators. MIX OUT mixes the three oscillators and white noise with their level knobs; the maker suggests using the individual outputs to avoid distortion, with MIX OUT carrying only noise. Each VCO reaches down to 3Hz for LFO use.",
+  "contributors": [
+    "jchiet"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "black-corporation-rachael",
+  "name": "Rachael",
+  "maker": "Black Corporation",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/black-corporation-rachael",
+    "listedAs": "Black Corporation Rachael"
+  },
+  "inputs": [
+    "GATE",
+    "SIGNAL INPUT",
+    "REF IN",
+    "1V/OCT",
+    "DEPTH CV",
+    "ATTACK CV",
+    "DECAY CV",
+    "SUSTAIN CV",
+    "RELEASE CV"
+  ],
+  "outputs": [
+    "MOD OUT",
+    "EG OUT",
+    "OSC OUT"
+  ],
+  "signals": {
+    "GATE": "gate",
+    "SIGNAL INPUT": "audio",
+    "REF IN": "audio",
+    "1V/OCT": "pitch",
+    "DEPTH CV": "cv",
+    "ATTACK CV": "cv",
+    "DECAY CV": "cv",
+    "SUSTAIN CV": "cv",
+    "RELEASE CV": "cv",
+    "MOD OUT": "audio",
+    "EG OUT": "cv",
+    "OSC OUT": "any"
+  },
+  "confidence": "high",
+  "source": "Panel graphic supplied by contributor (all 12 jacks checked); Rachael operation manual (2024), p.6 Inputs/Outputs list: https://black-corporation.com/m/assets/support/6/rachael_manual_eng.pdf",
+  "notes": "Labels as printed on the panel (SIGNAL INPUT is printed on two lines); the manual misprints ATTACK CV as 'ATTACH CV'. Ring modulator: Signal Input is the audio to modulate, Mod Out the result. The internal reference is a sine from the oscillator; patching Ref In replaces it. Osc Out carries the oscillator in VCO or LFO range (-5/+5V), shape set by the Square/CSaw/Sine switch (CSaw only in VCO mode), hence 'any'. 1V/OCT controls the oscillator. EG Out is the ADSR (0-10V); Gate threshold is 0-5V. Depth CV sets modulation depth (dry/wet balance).",
+  "contributors": [
+    "jchiet"
+  ]
+}

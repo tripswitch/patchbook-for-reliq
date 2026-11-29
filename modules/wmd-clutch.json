@@ -1,0 +1,42 @@
+{
+  "id": "wmd-clutch",
+  "name": "Clutch",
+  "maker": "WMD",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-clutch-",
+    "listedAs": "WMD Clutch"
+  },
+  "inputs": [
+    "PITCH A",
+    "A/B",
+    "SRF A",
+    "RELEASE",
+    "VELOCITY",
+    "FX PRM",
+    "CLSD",
+    "OPEN",
+    "CHOKE"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "PITCH A": "cv",
+    "A/B": "cv",
+    "SRF A": "cv",
+    "RELEASE": "cv",
+    "VELOCITY": "cv",
+    "FX PRM": "cv",
+    "CLSD": "gate",
+    "OPEN": "gate",
+    "CHOKE": "gate",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 10 jacks checked); Clutch user manual, sections 3-4: https://docs.wmdevices.com/clutch",
+  "notes": "Hi-hat sample player. The panel prints 'CLSD - ACC - OPEN' across two jacks: there is no separate accent jack, and triggering CLSD and OPEN together plays an accented hit (the manual lists ACCENT as an input, but it is this combination). CHOKE cuts the sound with a fast envelope. The CV ON/OFF switch blocks CV to PITCH A, A/B, SRF A and RELEASE; VELOCITY and FX PRM stay active by default. Surface B has no CV. ModularGrid also has an older 'wmd-clutch' page; this file uses the main listing at wmd-clutch-.",
+  "contributors": [
+    "jchiet"
+  ]
+}

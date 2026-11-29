@@ -1,0 +1,38 @@
+{
+  "id": "synthesis-technology-e340",
+  "name": "E340 Cloud Generator",
+  "maker": "Synthesis Technology",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/synthesis-technology-e340-cloud-generator",
+    "listedAs": "Synthesis Technology E340 Cloud Generator"
+  },
+  "inputs": [
+    "1V/OCT",
+    "FM",
+    "SYNC",
+    "SPREAD",
+    "CHAOS",
+    "CHAOS BW"
+  ],
+  "outputs": [
+    "SAW OUT",
+    "SINE OUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "FM": "any",
+    "SYNC": "audio",
+    "SPREAD": "cv",
+    "CHAOS": "cv",
+    "CHAOS BW": "cv",
+    "SAW OUT": "audio",
+    "SINE OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); E340 Cloud Generator manual, Controls and Jacks items 8-15: https://synthtech.com/docs/E340_manual.pdf",
+  "notes": "Eight detunable VCOs mixed to two outputs; the DENSITY switch picks 2, 4 or 8 of them. No CV attenuators except FM: every CV adds to its knob, and for a full -5 to +5V swing the knob should be at 12 o'clock or the internal clamps limit it. SYNC hard-syncs above +0.25V. SAW OUT and SINE OUT are 10V pk-pk, DC-coupled. ModularGrid URL taken from search results (listing confirmed).",
+  "contributors": [
+    "jchiet"
+  ]
+}

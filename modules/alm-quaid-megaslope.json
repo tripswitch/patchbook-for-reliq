@@ -1,0 +1,54 @@
+{
+  "id": "alm-quaid-megaslope",
+  "name": "Quaid Megaslope",
+  "maker": "ALM Busy Circuits",
+  "hp": 19,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/alm-busy-circuits-quaid-megaslope",
+    "listedAs": "ALM Busy Circuits Quaid Megaslope"
+  },
+  "inputs": [
+    "STAGE 1 LEVEL",
+    "STAGE 1 TIME",
+    "STAGE 2 LEVEL",
+    "STAGE 2 TIME",
+    "STAGE 3 LEVEL",
+    "STAGE 3 TIME",
+    "STAGE 4 LEVEL",
+    "STAGE 4 TIME",
+    "STAGE 5 LEVEL",
+    "STAGE 5 TIME",
+    "TRIG",
+    "GATE"
+  ],
+  "outputs": [
+    "+/-OUT",
+    "+OUT",
+    "EOS",
+    "EOC"
+  ],
+  "signals": {
+    "STAGE 1 LEVEL": "cv",
+    "STAGE 1 TIME": "cv",
+    "STAGE 2 LEVEL": "cv",
+    "STAGE 2 TIME": "cv",
+    "STAGE 3 LEVEL": "cv",
+    "STAGE 3 TIME": "cv",
+    "STAGE 4 LEVEL": "cv",
+    "STAGE 4 TIME": "cv",
+    "STAGE 5 LEVEL": "cv",
+    "STAGE 5 TIME": "cv",
+    "TRIG": "gate",
+    "GATE": "gate",
+    "+/-OUT": "cv",
+    "+OUT": "cv",
+    "EOS": "gate",
+    "EOC": "gate"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 16 jacks checked); ALM020 manual v0.1: https://assets.busycircuits.com/docs/alm020-megaslope-manual.pdf",
+  "notes": "Top row: a Level and a Time CV input per stage (Stage 1-5 headings; prefixes ours), 0-5V, added to the slider and knob. The panel prints the bipolar output as '±Out'; written +/-OUT here. Mode button selects Env, Loop or Step. Env: TRIG fires all 5 stages, GATE holds at the sustain stage. Loop: both inputs reset to stage 1. Step: TRIG advances a step and GATE resets. +/-OUT is about -5 to +5V (sits at -5V when idle); +OUT is about 0-8V. EOS fires at the end of each stage, EOC at the end of a full cycle. The separate 'Quaid Megaslope - Grey' ModularGrid listing is the grey-panel edition.",
+  "contributors": [
+    "jchiet"
+  ]
+}

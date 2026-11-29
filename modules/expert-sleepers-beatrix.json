@@ -1,0 +1,34 @@
+{
+  "id": "expert-sleepers-beatrix",
+  "name": "Beatrix",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-beatrix",
+    "listedAs": "Expert Sleepers Beatrix"
+  },
+  "inputs": [
+    "FREQUENCY",
+    "OFFSET",
+    "DEPTH",
+    "FEEDBACK",
+    "INPUT"
+  ],
+  "outputs": [
+    "OUTPUT"
+  ],
+  "signals": {
+    "FREQUENCY": "cv",
+    "OFFSET": "cv",
+    "DEPTH": "cv",
+    "FEEDBACK": "cv",
+    "INPUT": "audio",
+    "OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); Beatrix user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/beatrix_manual.pdf",
+  "notes": "Phaser. FREQUENCY (approximately 1V/oct) and INPUT have attenuators (dotted lines on the panel). OFFSET sweeps the notches without moving the resonant frequency. Phase switch at 0 passes only the phase-shifted signal (resonant peak filter); Sum switch inverts the phase-shifted signal before mixing (+ is the classic phaser sound). Feedback is trimmed to stop just short of self-oscillation.",
+  "contributors": [
+    "jchiet"
+  ]
+}

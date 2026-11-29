@@ -1,0 +1,46 @@
+{
+  "id": "future-sound-systems-env1-cyclical-function-generator",
+  "name": "ENV1 Cyclical Function Generator",
+  "maker": "Future Sound Systems",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/future-sound-systems-env1-cyclical-function-generator",
+    "listedAs": "Future Sound Systems ENV1 Cyclical Function Generator"
+  },
+  "inputs": [
+    "CH1 TRIGGER",
+    "CH1 LOOP",
+    "CH1 A RATE",
+    "CH1 D RATE",
+    "CH2 TRIGGER",
+    "CH2 LOOP",
+    "CH2 A RATE",
+    "CH2 D RATE"
+  ],
+  "outputs": [
+    "CH1 FUNCTION",
+    "CH1 PULSE",
+    "CH2 FUNCTION",
+    "CH2 PULSE"
+  ],
+  "signals": {
+    "CH1 TRIGGER": "gate",
+    "CH1 LOOP": "gate",
+    "CH1 A RATE": "cv",
+    "CH1 D RATE": "cv",
+    "CH2 TRIGGER": "gate",
+    "CH2 LOOP": "gate",
+    "CH2 A RATE": "cv",
+    "CH2 D RATE": "cv",
+    "CH1 FUNCTION": "cv",
+    "CH1 PULSE": "gate",
+    "CH2 FUNCTION": "cv",
+    "CH2 PULSE": "gate"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo of contributor's own module (all 12 jacks checked); https://modulargrid.net/e/future-sound-systems-env1-cyclical-function-generator; specs from https://www.noisebug.net/products/future-sound-systems-env1-cyclical-function-generator",
+  "notes": "Two rows of six jacks, marked 1 (top) and 2 (bottom), sharing one set of labels: Trigger, Function, Pulse, Loop, A Rate, D Rate. CH1/CH2 prefixes added. Function output is 0 to +10V. Pulse is switchable per channel: end (End of Decay trigger, 0 to +10V) or comp (high while Function is above half range, 0 to +5V). Trigger and Loop thresholds are +2.5V; rear jumpers can make Loop also trigger. A Rate and D Rate go through the CV Depth attenuverters, which act as fine tune for each stage when unpatched.",
+  "contributors": [
+    "jchiet"
+  ]
+}

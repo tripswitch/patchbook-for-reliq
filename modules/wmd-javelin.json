@@ -1,0 +1,40 @@
+{
+  "id": "wmd-javelin",
+  "name": "Javelin",
+  "maker": "WMD",
+  "hp": 6,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-javelin",
+    "listedAs": "WMD Javelin"
+  },
+  "inputs": [
+    "AMP CV",
+    "ATTACK",
+    "RELEASE",
+    "IN",
+    "RESET",
+    "ACCENT",
+    "GATE"
+  ],
+  "outputs": [
+    "OUT",
+    "ENV"
+  ],
+  "signals": {
+    "AMP CV": "cv",
+    "ATTACK": "cv",
+    "RELEASE": "cv",
+    "IN": "audio",
+    "RESET": "gate",
+    "ACCENT": "cv",
+    "GATE": "gate",
+    "OUT": "audio",
+    "ENV": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 9 jacks checked); Javelin user manual section 2.2 Jacks: https://docs.wmdevices.com/javelin",
+  "notes": "Three rows of three jacks, labels printed below each jack. AMP CV, IN and OUT are the built-in VCA (linear, 5V = unity); the envelope is normalled to AMP CV. ATTACK and RELEASE are CV inputs for those stage times; holding MODE and pressing LOOP makes the RELEASE jack control decay time instead. ACCENT takes 0-5V CV to raise the envelope peak. RESET forces the envelope to 0V. GATE and RESET use a 2V threshold. ENV outputs at 3, 5 or 7V depending on the LEVEL setting.",
+  "contributors": [
+    "jchiet"
+  ]
+}

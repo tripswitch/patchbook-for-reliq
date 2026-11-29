@@ -1,0 +1,34 @@
+{
+  "id": "expert-sleepers-amelia",
+  "name": "Amelia",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-amelia",
+    "listedAs": "Expert Sleepers Amelia"
+  },
+  "inputs": [
+    "GATE",
+    "A",
+    "D",
+    "B",
+    "R"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "GATE": "gate",
+    "A": "cv",
+    "D": "cv",
+    "B": "cv",
+    "R": "cv",
+    "OUT": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); Amelia user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/amelia_manual.pdf",
+  "notes": "ADBR envelope. A, D and R are attack, decay and release time CVs (10V = full knob range); B is the break level, compared directly with the envelope (the switch from decay to release happens when the envelope passes it). Knob and CV add; negative CV is accepted. OUT peaks at 8V. Mode switch: Auto (free-running LFO), Break, Gated.",
+  "contributors": [
+    "jchiet"
+  ]
+}

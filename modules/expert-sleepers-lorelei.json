@@ -1,0 +1,38 @@
+{
+  "id": "expert-sleepers-lorelei",
+  "name": "Lorelei",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-lorelei",
+    "listedAs": "Expert Sleepers Lorelei"
+  },
+  "inputs": [
+    "V/OCT",
+    "LIN FM",
+    "EXP FM",
+    "X-MOD",
+    "SHAPE"
+  ],
+  "outputs": [
+    "SQUARE/PULSE",
+    "SINE/TRI",
+    "COSINE/SAW"
+  ],
+  "signals": {
+    "V/OCT": "pitch",
+    "LIN FM": "any",
+    "EXP FM": "any",
+    "X-MOD": "audio",
+    "SHAPE": "cv",
+    "SQUARE/PULSE": "audio",
+    "SINE/TRI": "audio",
+    "COSINE/SAW": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); Lorelei user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/lorelei_manual.pdf",
+  "notes": "Output jacks carry waveform icons only; names follow the manual (square/pulse, sine/pseudo-triangle, cosine/pseudo-saw). The Shape knob and SHAPE CV morph all three outputs together. EXP FM and SHAPE have attenuators (dotted lines on the panel). X-MOD is a cross-modulation/sync input that progressively stops the oscillator above about 3.3V; Lin and Exp FM work at audio or LFO rates, hence 'any'.",
+  "contributors": [
+    "jchiet"
+  ]
+}

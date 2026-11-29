@@ -1,0 +1,46 @@
+{
+  "id": "intellijel-dual-adsr",
+  "name": "Dual ADSR",
+  "maker": "Intellijel",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/intellijel-dual-adsr",
+    "listedAs": "Intellijel Dual ADSR"
+  },
+  "inputs": [
+    "ADSR 1 GATE",
+    "ADSR 1 RETRIG",
+    "ADSR 1 LEVEL",
+    "ADSR 2 GATE",
+    "ADSR 2 RETRIG",
+    "ADSR 2 LEVEL"
+  ],
+  "outputs": [
+    "ADSR 1 OUT",
+    "ADSR 1 INV OUT",
+    "ADSR 1 EOD",
+    "ADSR 2 OUT",
+    "ADSR 2 INV OUT",
+    "ADSR 2 EOD"
+  ],
+  "signals": {
+    "ADSR 1 GATE": "gate",
+    "ADSR 1 RETRIG": "gate",
+    "ADSR 1 LEVEL": "cv",
+    "ADSR 1 OUT": "cv",
+    "ADSR 1 INV OUT": "cv",
+    "ADSR 1 EOD": "gate",
+    "ADSR 2 GATE": "gate",
+    "ADSR 2 RETRIG": "gate",
+    "ADSR 2 LEVEL": "cv",
+    "ADSR 2 OUT": "cv",
+    "ADSR 2 INV OUT": "cv",
+    "ADSR 2 EOD": "gate"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); Dual ADSR manual rev 2021.08.04, p.7 Inputs & Outputs: https://intellijel.com/downloads/manuals/dual-adsr_manual_2021.08.04.pdf",
+  "notes": "Two identical sections, ADSR 1 (left) and ADSR 2 (right); ADSR 1/2 prefixes come from the section labels. Top row per section: GATE, RETRIG, LEVEL. Bottom row (outputs, dark boxes): the envelope (0 to +5V) and inverted envelope (0 to -5V), marked with icons only and named OUT and INV OUT here, then EOD. ADSR 2 GATE is normalled to ADSR 1 GATE. RETRIG restarts the attack while the gate is high. LEVEL (0-5V) sets output level through a linear VCA and is normalled to +5V. EOD goes high when the decay stage ends and stays high until the next attack.",
+  "contributors": [
+    "jchiet"
+  ]
+}

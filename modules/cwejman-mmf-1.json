@@ -1,0 +1,36 @@
+{
+  "id": "cwejman-mmf-1",
+  "name": "MMF-1",
+  "maker": "Cwejman",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/cwejman-mmf-1",
+    "listedAs": "Cwejman MMF-1"
+  },
+  "inputs": [
+    "AUDIO1",
+    "AUDIO2",
+    "CUTOFF CV1",
+    "CUTOFF CV2",
+    "Q-PEAK CV",
+    "SPACING CV"
+  ],
+  "outputs": [
+    "AUDIO"
+  ],
+  "signals": {
+    "AUDIO1": "audio",
+    "AUDIO2": "audio",
+    "CUTOFF CV1": "cv",
+    "CUTOFF CV2": "cv",
+    "Q-PEAK CV": "cv",
+    "SPACING CV": "cv",
+    "AUDIO": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 7 jacks checked); https://modulargrid.net/e/cwejman-mmf-1",
+  "notes": "Multimode filter (LP, HP, BP, three dual-bandpass modes, notch; 12 or 24dB). The panel prints CV1/CV2 under a CUTOFF heading and CV twice under Q-PEAK and SPACING, so those names are written out in full. AUDIO1 and AUDIO2 are mixed with their level knobs; CUTOFF CV1/CV2 and Q-PEAK CV have level knobs. AUDIO (white surround) is the output. MMF-1S is a different module.",
+  "contributors": [
+    "jchiet"
+  ]
+}

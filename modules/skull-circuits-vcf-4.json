@@ -1,0 +1,46 @@
+{
+  "id": "skull-circuits-vcf-4",
+  "name": "VCF-4",
+  "maker": "Skull & Circuits",
+  "hp": 20,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/skull-circuits-vcf-4",
+    "listedAs": "Skull & Circuits VCF-4"
+  },
+  "inputs": [
+    "A FREQ CV 1",
+    "A FREQ CV 2",
+    "A RES CV",
+    "A MODE",
+    "IN 1",
+    "IN 2",
+    "B MODE",
+    "B RES CV",
+    "B FREQ CV 1",
+    "B FREQ CV 2"
+  ],
+  "outputs": [
+    "OUT 1",
+    "OUT 2"
+  ],
+  "signals": {
+    "A FREQ CV 1": "cv",
+    "A FREQ CV 2": "cv",
+    "A RES CV": "cv",
+    "A MODE": "cv",
+    "IN 1": "audio",
+    "IN 2": "audio",
+    "B MODE": "cv",
+    "B RES CV": "cv",
+    "B FREQ CV 1": "cv",
+    "B FREQ CV 2": "cv",
+    "OUT 1": "audio",
+    "OUT 2": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); VCF-4 user manual (2023), front panel and functional diagram: https://www.skullandcircuits.com/shop/sc-vcf4-vcf-4-17/document/23",
+  "notes": "Dual 12dB switched-capacitor filter; the panel is mirrored, with Channel A on the left and Channel B on the right. Each channel has two Freq CV jacks (Freq CV 1 and 2 in the manual's diagram), a Res CV and a Mode CV, each with its own level knob. A/B prefixes come from the Channel A/B labels; 1/2 on the Freq CV jacks are ours, counted left to right. Mode sweeps continuously through LP, BP and HP. IN 2 is normalled to IN 1. The centre switch sets serial or parallel routing between IN 1/2, the two filters and OUT 1/2. The link knob (Free, 1:1, 2:1, 3:1) ties filter B's cutoff to filter A, at the same pitch or 1 or 2 octaves down; in any linked setting filter B's Cutoff knob and Freq CV inputs do nothing.",
+  "contributors": [
+    "jchiet"
+  ]
+}

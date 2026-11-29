@@ -1,0 +1,46 @@
+{
+  "id": "noise-reap-co-captains",
+  "name": "Co-Captains",
+  "maker": "Noise Reap",
+  "hp": 20,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/noise-reap-co-captains",
+    "listedAs": "Noise Reap Co-Captains"
+  },
+  "inputs": [
+    "HP IN",
+    "HP CV A",
+    "HP CV B",
+    "HP PEAK",
+    "COMBO",
+    "LP IN",
+    "LP IN 2",
+    "LP CV A",
+    "LP CV B",
+    "LP PEAK"
+  ],
+  "outputs": [
+    "HP OUT",
+    "LP OUT"
+  ],
+  "signals": {
+    "HP IN": "audio",
+    "HP CV A": "cv",
+    "HP CV B": "cv",
+    "HP PEAK": "cv",
+    "COMBO": "cv",
+    "LP IN": "audio",
+    "LP IN 2": "audio",
+    "LP CV A": "cv",
+    "LP CV B": "cv",
+    "LP PEAK": "cv",
+    "HP OUT": "audio",
+    "LP OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 12 jacks checked); https://modulargrid.net/e/noise-reap-co-captains (manufacturer-approved)",
+  "notes": "Dual 24dB/oct filter: highpass (left box) into lowpass (right box). The panel prints IN, CV A, CV B and PEAK on both sides, so HP/LP prefixes are added; HPout, IN 2 and OUT are as printed. LP IN is printed '(LPin)' in brackets: it is normalled from the highpass output, so the filters run in series and form a variable-width bandpass until LP IN is patched. LP IN 2 is an additional lowpass audio input for mixing. CV A and CV B are cutoff CV inputs with attenuators; PEAK is resonance CV. COMBO is CV for the combo/bandpass section, with the CV C attenuator; the COMBO knob is bipolar.",
+  "contributors": [
+    "jchiet"
+  ]
+}

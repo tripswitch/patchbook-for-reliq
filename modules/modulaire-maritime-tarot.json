@@ -1,0 +1,34 @@
+{
+  "id": "modulaire-maritime-tarot",
+  "name": "TAROT",
+  "maker": "Modulaire Maritime",
+  "hp": 12,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/modulaire-maritime-tarot",
+    "listedAs": "Modulaire Maritime TAROT"
+  },
+  "inputs": [
+    "IN",
+    "CV IN 1",
+    "CV IN 2",
+    "CV IN 3"
+  ],
+  "outputs": [
+    "OUT",
+    "LFO OUT"
+  ],
+  "signals": {
+    "IN": "audio",
+    "CV IN 1": "any",
+    "CV IN 2": "any",
+    "CV IN 3": "any",
+    "OUT": "audio",
+    "LFO OUT": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); manufacturer description https://www.modulaire-maritime.com/single-post/tarot-pseudo-paraphonic-waveshaper-1; https://modulargrid.net/e/modulaire-maritime-tarot (manufacturer-approved)",
+  "notes": "Original Tarot, not Tarot 'La Coupe' (a separate module with more jacks). OUT is the boxed jack at top right. IN expects triangle, sine or saw-type waves, or any audio; the PLL frequency section tracks it over about five octaves. The built-in triangle LFO is normalled to all three CV inputs; patching one breaks that normal. CV IN 1 offsets the rectifier (Offset 1 attenuator), CV IN 2 the Warp Range folder (Offset 2), CV IN 3 the symmetry (Offset 3). The maker suggests patching oscillators into the CV inputs for ring-mod-like timbres, hence 'any'. LFO OUT is the same LFO, for syncing other modules.",
+  "contributors": [
+    "jchiet"
+  ]
+}

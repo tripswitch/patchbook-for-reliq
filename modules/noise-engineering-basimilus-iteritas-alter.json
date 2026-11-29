@@ -1,0 +1,44 @@
+{
+  "id": "noise-engineering-basimilus-iteritas-alter",
+  "name": "Basimilus Iteritas Alter",
+  "maker": "Noise Engineering",
+  "hp": 10,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/noise-engineering-basimilus-iteritas-alter-",
+    "listedAs": "Noise Engineering Basimilus Iteritas Alter"
+  },
+  "inputs": [
+    "PITCH",
+    "ATTACK",
+    "S/L/M",
+    "SPREAD",
+    "MORPH",
+    "DECAY",
+    "B/A/T",
+    "HARM",
+    "FOLD",
+    "TRIG"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "PITCH": "pitch",
+    "ATTACK": "cv",
+    "S/L/M": "cv",
+    "SPREAD": "cv",
+    "MORPH": "cv",
+    "DECAY": "cv",
+    "B/A/T": "cv",
+    "HARM": "cv",
+    "FOLD": "cv",
+    "TRIG": "gate",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 11 jacks checked); Basimilus Iteritas Alia manual (covers the original Alter in its note and Legacy sections): https://noiseengineering.us/manuals/basimilus-iteritas-alia/",
+  "notes": "Original Basimilus Iteritas Alter (BIA), not the Alia reissue: no Env Out jack, a pitch knob rather than an encoder, and a 0 to 8V pitch CV range. S/L/M and B/A/T are CV inputs for the Skin/Liquid/Metal and Bass/Alto/Treble switches. HARM is the Harmonic CV. Knobs offset their CV inputs. TRIG fires the envelope (any gate or trigger; works at audio rate too); the HIT button does the same by hand. Uses the main ModularGrid listing (ID 8723); a separate 'Basimilus Iteritas Alter (Black)' listing also exists.",
+  "contributors": [
+    "jchiet"
+  ]
+}

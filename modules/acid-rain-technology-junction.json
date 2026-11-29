@@ -1,0 +1,38 @@
+{
+  "id": "acid-rain-technology-junction",
+  "name": "Junction",
+  "maker": "Acid Rain Technology",
+  "hp": 4,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/acid-rain-technology-junction",
+    "listedAs": "Acid Rain Technology Junction"
+  },
+  "inputs": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4"
+  ],
+  "outputs": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4"
+  ],
+  "signals": {
+    "IN 1": "any",
+    "IN 2": "any",
+    "IN 3": "any",
+    "IN 4": "any",
+    "OUT 1": "any",
+    "OUT 2": "any",
+    "OUT 3": "any",
+    "OUT 4": "any"
+  },
+  "confidence": "medium",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks counted); Junction manual (jacks 2-9): https://cdn.shopify.com/s/files/1/0053/9151/5766/files/Junction_Manual.pdf?v=1679586673",
+  "notes": "The panel has no jack labels apart from '+5V' over the first input, so the names are ours. Left column (top to bottom) is inputs 1-4, right column is outputs 1-4, one attenuverter per channel (center = 0V). IN 1 is normalled to +5V; each unpatched input copies the nearest patched input above it (arrows on the panel). Each patched output carries its own channel plus every unpatched output above it, so OUT 4 alone gives a mix of all four. DC-coupled, works with CV or audio; outputs clip at the +/-12V rails.",
+  "contributors": [
+    "jchiet"
+  ]
+}

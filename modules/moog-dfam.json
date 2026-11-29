@@ -1,0 +1,70 @@
+{
+  "id": "moog-dfam",
+  "name": "DFAM",
+  "maker": "Moog Music Inc.",
+  "hp": 60,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/moog-music-inc-dfam-drummer-from-another-mother",
+    "listedAs": "Moog Music Inc. DFAM - Drummer From Another Mother"
+  },
+  "inputs": [
+    "TRIGGER IN",
+    "VCA CV",
+    "VELOCITY IN",
+    "VCA DECAY",
+    "EXT AUDIO",
+    "VCF DECAY",
+    "NOISE LEVEL",
+    "VCO DECAY",
+    "VCF MOD",
+    "VCO 1 CV",
+    "1-2 FM AMT",
+    "VCO 2 CV",
+    "TEMPO",
+    "RUN/STOP",
+    "ADV/CLOCK"
+  ],
+  "outputs": [
+    "VCA",
+    "VCA EG",
+    "VCF EG",
+    "VCO EG",
+    "VCO 1",
+    "VCO 2",
+    "TRIGGER OUT",
+    "VELOCITY OUT",
+    "PITCH"
+  ],
+  "signals": {
+    "TRIGGER IN": "gate",
+    "VCA CV": "cv",
+    "VELOCITY IN": "cv",
+    "VCA DECAY": "cv",
+    "EXT AUDIO": "audio",
+    "VCF DECAY": "cv",
+    "NOISE LEVEL": "cv",
+    "VCO DECAY": "cv",
+    "VCF MOD": "any",
+    "VCO 1 CV": "pitch",
+    "1-2 FM AMT": "cv",
+    "VCO 2 CV": "pitch",
+    "TEMPO": "cv",
+    "RUN/STOP": "gate",
+    "ADV/CLOCK": "clock",
+    "VCA": "audio",
+    "VCA EG": "cv",
+    "VCF EG": "cv",
+    "VCO EG": "cv",
+    "VCO 1": "audio",
+    "VCO 2": "audio",
+    "TRIGGER OUT": "gate",
+    "VELOCITY OUT": "cv",
+    "PITCH": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 24 jacks checked); DFAM manual (2017), Patchbay pp.24-29: https://cdn.inmusicbrands.com/Moog/DFAM/DFAM_Manual.pdf",
+  "notes": "24-point patchbay, 15 inputs / 9 outputs (outputs in reverse text on the panel). TRIGGER and VELOCITY each appear twice, as an input in the left column and an output in the bottom row; IN/OUT suffixes added. The panel's '1->2 FM AMT' is written 1-2 FM AMT. TRIGGER IN is normalled to the sequencer clock and VELOCITY IN to the step VELOCITY knobs. VCO 1 CV and VCO 2 CV are 1V/oct. TEMPO is 1V/oct to the clock oscillator, up to audio rate. ADV/CLOCK steps the sequencer on each rising edge and the TEMPO knob is then ignored. EXT AUDIO replaces the noise source. VCF MOD replaces noise as the filter modulation source (scaled by NOISE / VCF MOD) and is often fed audio, hence 'any'. Outputs: VCA is the main audio out; the three EG outputs are 0-8V; PITCH is the step pitch (-5 to +5V); TRIGGER OUT is a 1ms 5V pulse per step. The rear 1/4\" audio out and 12V DC power are not patch jacks and are not listed.",
+  "contributors": [
+    "jchiet"
+  ]
+}

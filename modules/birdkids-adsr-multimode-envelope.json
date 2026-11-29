@@ -1,0 +1,26 @@
+{
+  "id": "birdkids-adsr-multimode-envelope",
+  "name": "ADSR Multimode Envelope",
+  "maker": "birdkids",
+  "hp": 4,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/birdkids-adsr-multimode-envelope-envelope-generator",
+    "listedAs": "birdkids ADSR Multimode Envelope Envelope Generator"
+  },
+  "inputs": [
+    "IN"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "IN": "gate",
+    "OUT": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (both jacks checked); https://modulargrid.net/e/birdkids-adsr-multimode-envelope-envelope-generator (input trigger/gate, output out)",
+  "notes": "IN takes a trigger or gate. MODE button selects ADSR or ADHSR, each one-shot, retriggerable or looping (looping makes it an LFO); TIME selects short, mid or long ranges. ModularGrid also lists the same panel as 'birdkids TheBateleur - Envelope Generator' (https://modulargrid.net/e/modules/view/8132); listedAs here matches the ADSR Multimode Envelope listing.",
+  "contributors": [
+    "jchiet"
+  ]
+}

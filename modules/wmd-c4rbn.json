@@ -1,0 +1,42 @@
+{
+  "id": "wmd-c4rbn",
+  "name": "C4RBN",
+  "maker": "WMD",
+  "hp": 4,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/wmd-c4rbn",
+    "listedAs": "WMD C4RBN"
+  },
+  "inputs": [
+    "SAT",
+    "PING",
+    "FM",
+    "RES",
+    "IN",
+    "V/OCT"
+  ],
+  "outputs": [
+    "BP",
+    "HP",
+    "LP",
+    "4P"
+  ],
+  "signals": {
+    "SAT": "cv",
+    "PING": "gate",
+    "FM": "cv",
+    "RES": "cv",
+    "IN": "audio",
+    "V/OCT": "pitch",
+    "BP": "audio",
+    "HP": "audio",
+    "LP": "audio",
+    "4P": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 10 jacks checked); C4RBN user manual section 2.2 Inputs & Outputs: https://docs.wmdevices.com/c4rbn",
+  "notes": "Pronounced 'Carbon'. Two columns of five jacks, labels printed below each jack. LP, BP and HP are the 2-pole outputs of the first filter; 4P is the second filter in series, with its response (HP/BP/LP) chosen by the mode button and an optional wavefolder. FM is an exponential cutoff input scaled by the FM inverting attenuator; V/OCT is the calibrated keytracking input. SAT is CV for the input saturator. PING takes a gate or trigger and fires a fast vactrol-style decay envelope.",
+  "contributors": [
+    "jchiet"
+  ]
+}

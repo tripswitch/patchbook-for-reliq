@@ -1,0 +1,50 @@
+{
+  "id": "roland-system-500-540",
+  "name": "SYSTEM-500 540",
+  "maker": "Roland",
+  "hp": 16,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/roland-system-500-540",
+    "listedAs": "Roland SYSTEM-500 540"
+  },
+  "inputs": [
+    "ENV1 EXT",
+    "CV FREQ",
+    "ENV2 EXT"
+  ],
+  "outputs": [
+    "ENV1 OUT A",
+    "ENV1 OUT B",
+    "ENV1 INV OUT",
+    "SQUARE",
+    "TRIANGLE",
+    "SAW",
+    "INV SAW",
+    "SINE",
+    "ENV2 OUT A",
+    "ENV2 OUT B",
+    "ENV2 INV OUT"
+  ],
+  "signals": {
+    "ENV1 EXT": "gate",
+    "CV FREQ": "cv",
+    "ENV2 EXT": "gate",
+    "ENV1 OUT A": "cv",
+    "ENV1 OUT B": "cv",
+    "ENV1 INV OUT": "cv",
+    "SQUARE": "cv",
+    "TRIANGLE": "cv",
+    "SAW": "cv",
+    "INV SAW": "cv",
+    "SINE": "cv",
+    "ENV2 OUT A": "cv",
+    "ENV2 OUT B": "cv",
+    "ENV2 INV OUT": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 14 jacks checked); Roland SYSTEM-500 540 specifications (connector list): https://www.roland.com/us/products/system-500_540/specifications/",
+  "notes": "Envelope 1 on top, envelope 2 at the bottom, LFO jacks in the middle row. Each envelope row: EXT (external trigger input), two envelope outputs joined by the envelope symbol, and the inverted envelope output; ENV1/ENV2 prefixes and OUT A/B are ours. The EXT/CYCL switch picks the external trigger or free-running cycle; MANUAL fires the envelope by hand. LFO outputs carry waveform icons only; names follow Roland's list in panel order (square, triangle, saw, inverted saw, sine). CV FREQ controls the LFO rate. KYBD TRIG and DELAY TRIG switches let envelope 1 or 2 reset the LFO and its delay.",
+  "contributors": [
+    "jchiet"
+  ]
+}

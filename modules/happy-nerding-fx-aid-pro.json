@@ -1,0 +1,40 @@
+{
+  "id": "happy-nerding-fx-aid-pro",
+  "name": "FX AID Pro",
+  "maker": "Happy Nerding",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/happy-nerding-fx-aid-pro",
+    "listedAs": "Happy Nerding FX AID Pro"
+  },
+  "inputs": [
+    "CV1",
+    "CV2",
+    "CV3",
+    "IN L",
+    "IN R",
+    "SRR",
+    "D/W"
+  ],
+  "outputs": [
+    "OUT L",
+    "OUT R"
+  ],
+  "signals": {
+    "CV1": "cv",
+    "CV2": "cv",
+    "CV3": "cv",
+    "IN L": "audio",
+    "IN R": "audio",
+    "SRR": "any",
+    "D/W": "cv",
+    "OUT L": "audio",
+    "OUT R": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 9 jacks checked); https://modulargrid.net/e/happy-nerding-fx-aid-pro and the FX AID PRO user manual (https://manuals.online/happynerding/music-pedal/fx-aid-pro/user-manual/syx9); the maker's site blocks automated access",
+  "notes": "CV1-CV3 (top) modulate effect parameters 1-3. The stereo input L/R sits under the IN gain knob; the stereo output L/R is in the dark box at bottom right (IN/OUT prefixes ours). SRR (sample rate reduction) takes CV or audio and can be routed to parameters 1-3 or effect selection; it is also used to load firmware by playing a .wav into it. D/W is CV for the dry/wet mix. Black and silver panels share the same ModularGrid listing.",
+  "contributors": [
+    "jchiet"
+  ]
+}

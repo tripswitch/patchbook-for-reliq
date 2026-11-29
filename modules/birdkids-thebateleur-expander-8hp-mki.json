@@ -1,0 +1,34 @@
+{
+  "id": "birdkids-thebateleur-expander-8hp-mki",
+  "name": "The Bateleur Expander (8HP) MKI",
+  "maker": "birdkids",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/birdkids-thebateleur-expander-8hp-mki",
+    "listedAs": "birdkids TheBateleur Expander (8HP) MKI"
+  },
+  "inputs": [
+    "RESONANCE",
+    "CUTOFF",
+    "FM",
+    "VCA",
+    "IN"
+  ],
+  "outputs": [
+    "OUT"
+  ],
+  "signals": {
+    "RESONANCE": "cv",
+    "CUTOFF": "cv",
+    "FM": "any",
+    "VCA": "cv",
+    "IN": "audio",
+    "OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); https://modulargrid.net/e/birdkids-thebateleur-expander-8hp-mki (inputs resonance CV, cutoff CV, fm, vca CV, vca input; output vca out)",
+  "notes": "The three left-hand jacks have no labels of their own; they sit beside the Resonance, Cutoff and FM knobs, which name them here. The bottom row is printed vca / in / out: VCA is the VCA's CV input and IN/OUT are the VCA's audio input and output (the VCO's built-in VCA). The small in and vca knobs set input level and VCA CV amount. Connects to the VCO over a rear ribbon cable, so it draws no power itself.",
+  "contributors": [
+    "jchiet"
+  ]
+}

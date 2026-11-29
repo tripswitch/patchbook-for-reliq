@@ -1,0 +1,34 @@
+{
+  "id": "birdkids-thebateleur-mixer-noise",
+  "name": "The Bateleur - Mixer / Noise",
+  "maker": "birdkids",
+  "hp": 6,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/birdkids-thebateleur-mixer-noise",
+    "listedAs": "birdkids TheBateleur - Mixer / Noise"
+  },
+  "inputs": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4"
+  ],
+  "outputs": [
+    "NOISE",
+    "MIX"
+  ],
+  "signals": {
+    "IN 1": "audio",
+    "IN 2": "audio",
+    "IN 3": "audio",
+    "IN 4": "audio",
+    "NOISE": "audio",
+    "MIX": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); https://modulargrid.net/e/birdkids-thebateleur-mixer-noise (manufacturer-approved)",
+  "notes": "Four input jacks on the left, each beside a level knob numbered 1-4 on the panel; IN prefixes added. The white noise source is normalled to IN 4 (magenta knob) when nothing is patched there. NOISE (magenta ring) is a direct noise output; MIX is the summed output. DC-coupled.",
+  "contributors": [
+    "jchiet"
+  ]
+}

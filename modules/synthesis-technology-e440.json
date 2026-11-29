@@ -1,0 +1,38 @@
+{
+  "id": "synthesis-technology-e440",
+  "name": "E440 Discrete OTA VCF",
+  "maker": "Synthesis Technology",
+  "hp": 14,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/synthesis-technology-e440-discrete-ota-vcf",
+    "listedAs": "Synthesis Technology E440 Discrete OTA VCF"
+  },
+  "inputs": [
+    "1V/OCT",
+    "FM 1",
+    "FM 2",
+    "RES CV",
+    "AUDIO IN"
+  ],
+  "outputs": [
+    "2 POLE OUT",
+    "3 POLE OUT",
+    "4 POLE OUT"
+  ],
+  "signals": {
+    "1V/OCT": "pitch",
+    "FM 1": "cv",
+    "FM 2": "cv",
+    "RES CV": "cv",
+    "AUDIO IN": "audio",
+    "2 POLE OUT": "audio",
+    "3 POLE OUT": "audio",
+    "4 POLE OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); E440 Discrete OTA VCF manual, Controls and Jacks items 6-7: https://synthtech.com/docs/E440_manual.pdf",
+  "notes": "Lowpass VCF with three simultaneous outputs: 2-pole (12dB/oct), 3-pole (18dB/oct) and 4-pole (24dB/oct). All cutoff CVs are summed; FM 1 has an attenuator, FM 2 an inverting attenuator (12 o'clock = off), 1V/OCT and RES CV none. RES CV takes 0 to +5V. Self-oscillates at high resonance and tracks 1V/oct over about 4 octaves. DRIVE sets AUDIO IN level, up to about 2x gain. ModularGrid lists two entries named 'Synthesis Technology E440 Discrete OTA VCF'; the URL follows the slug pattern of the original listing but could not be opened to confirm.",
+  "contributors": [
+    "jchiet"
+  ]
+}

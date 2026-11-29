@@ -1,0 +1,44 @@
+{
+  "id": "pittsburgh-modular-double-helix-wavetable-processor",
+  "name": "Double Helix Wavetable Processor",
+  "maker": "Pittsburgh Modular",
+  "hp": 16,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/pittsburgh-modular-double-helix-wavetable-processor",
+    "listedAs": "Pittsburgh Modular Double Helix Wavetable Processor"
+  },
+  "inputs": [
+    "W. DETUNE CV",
+    "W. SELECT CV",
+    "W. SWEEP CV",
+    "P. SELECT CV",
+    "P. CONTROLLER CV",
+    "PITCH",
+    "BANK",
+    "DIRECTION",
+    "STEP"
+  ],
+  "outputs": [
+    "WAVE",
+    "MIX"
+  ],
+  "signals": {
+    "W. DETUNE CV": "cv",
+    "W. SELECT CV": "cv",
+    "W. SWEEP CV": "cv",
+    "P. SELECT CV": "cv",
+    "P. CONTROLLER CV": "cv",
+    "PITCH": "pitch",
+    "BANK": "gate",
+    "DIRECTION": "gate",
+    "STEP": "gate",
+    "WAVE": "audio",
+    "MIX": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 11 jacks checked); jack functions from https://www.perfectcircuit.com/pittsburgh-double-helix-red-knobs.html (the Double Helix pamphlet PDF is image-only) and https://modulargrid.net/e/pittsburgh-modular-double-helix-wavetable-processor",
+  "notes": "16HP reissue of the 9-bit wavetable oscillator; not the Lifeforms Double Helix Oscillator, which is a different module. Upper row: five CV inputs, each under its attenuator (wavetable detune, select and sweep; process select and controller). Lower row: PITCH (1V/oct), BANK, DIRECTION and STEP inputs, then the WAVE and MIX outputs (labelled in red on the panel). WAVE is the raw wavetable output and MIX the processed mix. BANK, DIRECTION and STEP are set to 'gate' on the assumption that they mirror the toggle switches of the same names; the source doesn't say.",
+  "contributors": [
+    "jchiet"
+  ]
+}

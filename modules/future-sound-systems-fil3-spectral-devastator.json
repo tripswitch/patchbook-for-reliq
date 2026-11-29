@@ -1,0 +1,38 @@
+{
+  "id": "future-sound-systems-fil3-spectral-devastator",
+  "name": "FIL3 Spectral Devastator",
+  "maker": "Future Sound Systems",
+  "hp": 16,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/future-sound-systems-fil3-spectral-devastator",
+    "listedAs": "Future Sound Systems FIL3 Spectral Devastator"
+  },
+  "inputs": [
+    "HPF INPUT",
+    "HPF CUTOFF",
+    "HPF COLOUR",
+    "LPF INPUT",
+    "LPF CUTOFF",
+    "LPF COLOUR"
+  ],
+  "outputs": [
+    "HPF OUTPUT",
+    "LPF OUTPUT"
+  ],
+  "signals": {
+    "HPF INPUT": "audio",
+    "HPF CUTOFF": "cv",
+    "HPF COLOUR": "cv",
+    "LPF INPUT": "audio",
+    "LPF CUTOFF": "cv",
+    "LPF COLOUR": "cv",
+    "HPF OUTPUT": "audio",
+    "LPF OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo of contributor's own module (all 8 jacks checked); FIL2 user guide (http://www.futuresoundsystems.co.uk/fil2guide.pdf) for normalling behaviour",
+  "notes": "Single row of 8 jacks: Input, Cutoff, Colour, Output for the HPF (left half) then the LPF (right half); HPF/LPF prefixes added from the section labels above the jacks. Cutoff CV depth is set by the Cutoff CV attenuverter, Colour CV by the small CV knob. Each filter's Normalling switch (Pre/Post) ties it to the other filter without a cable, for series or parallel use.",
+  "contributors": [
+    "jchiet"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "expert-sleepers-persephone",
+  "name": "Persephone",
+  "maker": "Expert Sleepers",
+  "hp": 8,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/expert-sleepers-persephone",
+    "listedAs": "Expert Sleepers Persephone"
+  },
+  "inputs": [
+    "CV IN 1",
+    "CV IN 2",
+    "INPUT 1",
+    "INPUT 2"
+  ],
+  "outputs": [
+    "CV OUT",
+    "OUTPUT"
+  ],
+  "signals": {
+    "CV IN 1": "cv",
+    "CV IN 2": "cv",
+    "INPUT 1": "audio",
+    "INPUT 2": "audio",
+    "CV OUT": "cv",
+    "OUTPUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 6 jacks checked); Persephone user manual rev 1.0, p.5 Inputs and outputs: https://expert-sleepers.co.uk/downloads/manuals/persephone_manual.pdf",
+  "notes": "The panel prints CV in and Input twice each; 1 and 2 (top to bottom) are ours. CV IN 1 has the attenuator (dotted line on the panel); the two CV inputs are summed, as are the two audio inputs. CV OUT is the CV after the sample-and-hold, which steps only at audio zero-crossings when Zero cross is on. JFET VCA with Pre and Post gain for overdrive; DC-coupled audio path.",
+  "contributors": [
+    "jchiet"
+  ]
+}

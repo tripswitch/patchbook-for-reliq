@@ -1,0 +1,60 @@
+{
+  "id": "malekko-heavy-industry-manther-growl",
+  "name": "Manther Growl",
+  "maker": "Malekko Heavy Industry",
+  "hp": 26,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/malekko-heavy-industry-manther-growl",
+    "listedAs": "Malekko Heavy Industry Manther Growl"
+  },
+  "inputs": [
+    "SQUARE CV",
+    "SAW CV",
+    "TRI CV",
+    "SHAPE CV IN",
+    "1V/O",
+    "VCA GATE",
+    "PWM",
+    "EXT IN",
+    "VCA CV",
+    "VCF GATE",
+    "FREQ CV",
+    "RES CV"
+  ],
+  "outputs": [
+    "SQUARE OUT",
+    "SAW OUT",
+    "TRI OUT",
+    "VCA ENV OUT",
+    "LFO OUT",
+    "VCA OUT",
+    "VCF ENV OUT"
+  ],
+  "signals": {
+    "SQUARE CV": "cv",
+    "SAW CV": "cv",
+    "TRI CV": "cv",
+    "SHAPE CV IN": "cv",
+    "1V/O": "pitch",
+    "VCA GATE": "gate",
+    "PWM": "cv",
+    "EXT IN": "audio",
+    "VCA CV": "cv",
+    "VCF GATE": "gate",
+    "FREQ CV": "cv",
+    "RES CV": "cv",
+    "SQUARE OUT": "audio",
+    "SAW OUT": "audio",
+    "TRI OUT": "audio",
+    "VCA ENV OUT": "cv",
+    "LFO OUT": "cv",
+    "VCA OUT": "audio",
+    "VCF ENV OUT": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 19 jacks checked); Manther Growl manual v1: https://www.manualslib.com/manual/1608134/Malekko-Manther-Growl.html",
+  "notes": "Top row: an OUT and a CV IN for each waveform above its level knob (square, saw, tri, marked with icons only; names ours), then SHAPE CV IN. The CV INs control each waveform's level in the internal mix. The panel prints GATE and ENV OUT twice in the middle row: the left pair belongs to the VCA envelope and the right pair to the filter envelope, so VCA/VCF prefixes are added. VCA OUT is the end of the signal path (post-VCA). EXT IN feeds external audio into the filter. The Tri/All switch sets whether the wavefolder acts on the triangle only or on all waveforms and the external input. LFO PITCH, LFO PW and LFO CUTOFF knobs send the internal LFO to those destinations.",
+  "contributors": [
+    "jchiet"
+  ]
+}

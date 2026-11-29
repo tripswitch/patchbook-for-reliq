@@ -1,0 +1,46 @@
+{
+  "id": "future-sound-systems-fil4-timbral-sculptor",
+  "name": "FIL4 Timbral Sculptor",
+  "maker": "Future Sound Systems",
+  "hp": 16,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/future-sound-systems-fil4-timbral-sculptor",
+    "listedAs": "Future Sound Systems FIL4 Timbral Sculptor"
+  },
+  "inputs": [
+    "LP CV",
+    "BP CV",
+    "HP CV",
+    "VCA CV",
+    "VCA IN",
+    "CHAIN IN",
+    "FREQ CV1",
+    "FREQ CV2",
+    "RESONANCE"
+  ],
+  "outputs": [
+    "VCA OUT",
+    "CHAIN OUT",
+    "TIMBRE OUT"
+  ],
+  "signals": {
+    "LP CV": "cv",
+    "BP CV": "cv",
+    "HP CV": "cv",
+    "VCA CV": "cv",
+    "VCA IN": "audio",
+    "CHAIN IN": "audio",
+    "FREQ CV1": "pitch",
+    "FREQ CV2": "cv",
+    "RESONANCE": "cv",
+    "VCA OUT": "audio",
+    "CHAIN OUT": "audio",
+    "TIMBRE OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo of contributor's own module (all 12 jacks checked); FIL4 user manual (https://manuals.plus/future-sound-system/fil4-timbral-sculptor-eurorack-filter-and-wavefolder-module-manual)",
+  "notes": "Top row: four jacks joined by panel lines to the LP, BP, HP and VCA CV knobs, then VCA In and VCA Out. The first three are unlabelled CV inputs for the LP/BP/HP state VCAs, named LP CV/BP CV/HP CV here. Bottom row as printed. Freq CV1 tracks 1V/Oct; Freq CV2 and Resonance go through the CV2 and CV attenuverters. VCA Routing switch: in 'input' audio goes into VCA In and the result comes out of Chain Out; in 'output' audio goes into Chain In and the result comes out of VCA Out. The VCA can also be used on its own.",
+  "contributors": [
+    "jchiet"
+  ]
+}

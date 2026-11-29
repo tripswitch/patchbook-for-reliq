@@ -1,0 +1,38 @@
+{
+  "id": "intellijel-quadra",
+  "name": "Quadra",
+  "maker": "Intellijel",
+  "hp": 12,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/intellijel-quadra",
+    "listedAs": "Intellijel Quadra"
+  },
+  "inputs": [
+    "TRIG 1",
+    "TRIG 2",
+    "TRIG 3",
+    "TRIG 4"
+  ],
+  "outputs": [
+    "ENV 1",
+    "ENV 2",
+    "ENV 3",
+    "ENV 4"
+  ],
+  "signals": {
+    "TRIG 1": "gate",
+    "TRIG 2": "gate",
+    "TRIG 3": "gate",
+    "TRIG 4": "gate",
+    "ENV 1": "cv",
+    "ENV 2": "cv",
+    "ENV 3": "cv",
+    "ENV 4": "cv"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); Quadra & Expander manual rev 2018.09.13, p.8 Inputs and Outputs: https://intellijel.com/downloads/manuals/quadra_manual_2018.09.13.pdf; width from ModularGrid (manufacturer-approved)",
+  "notes": "Four function generators, each with a TRIG input (trigger or gate) and an ENV output (0 to +8V). Per-channel switches select exponential or linear curves and AD, ASR or Cycle (unipolar LFO) mode. 12HP per ModularGrid and the panel photo; the manual's spec table says 6 hp, which appears to be an error. The optional Quadra Expander has its own jacks and would be a separate entry.",
+  "contributors": [
+    "jchiet"
+  ]
+}

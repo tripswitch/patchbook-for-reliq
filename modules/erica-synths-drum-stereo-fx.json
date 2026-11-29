@@ -1,0 +1,38 @@
+{
+  "id": "erica-synths-drum-stereo-fx",
+  "name": "Drum Stereo FX",
+  "maker": "Erica Synths",
+  "hp": 10,
+  "modulargrid": {
+    "url": "https://modulargrid.net/e/erica-synths-drum-stereo-fx",
+    "listedAs": "Erica Synths Drum Stereo FX"
+  },
+  "inputs": [
+    "L IN",
+    "R IN",
+    "TIME CV",
+    "FBK CV",
+    "SYNC",
+    "PATCH CV"
+  ],
+  "outputs": [
+    "L OUT",
+    "R OUT"
+  ],
+  "signals": {
+    "L IN": "audio",
+    "R IN": "audio",
+    "TIME CV": "cv",
+    "FBK CV": "cv",
+    "SYNC": "clock",
+    "PATCH CV": "cv",
+    "L OUT": "audio",
+    "R OUT": "audio"
+  },
+  "confidence": "high",
+  "source": "Front-panel photo supplied by contributor (all 8 jacks checked); Stereo FX manual, Inputs/Outputs section: https://www.ericasynths.lv/media/Stereo_FX_manual.pdf",
+  "notes": "Panel reads STEREO FX; ModularGrid and Erica list it as Drum Stereo FX. L IN is normalled to R IN, so a mono signal feeds both channels. TIME CV controls delay time or reverb size and goes through the Time CV attenuator; FBK CV has no attenuator. SYNC takes a clock that sets the delay time, turning the Time knob into a divider/multiplier; it does nothing in reverb mode. PATCH CV steps through the 10 preset patches. CV range -5 to +5V.",
+  "contributors": [
+    "jchiet"
+  ]
+}
